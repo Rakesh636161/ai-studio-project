@@ -1,0 +1,6 @@
+{
+  "name": "AlphaWave AI – AI Course Generator",
+  "description": "Complete AI-Powered Personalized Learning Management Platform with concept-level video recommendations, handwritten assessments, and study guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
